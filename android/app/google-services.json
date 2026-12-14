@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "585356646245",
+    "project_id": "psyduck-971c6",
+    "storage_bucket": "psyduck-971c6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:585356646245:android:909224c28dae2ccb85338c",
+        "android_client_info": {
+          "package_name": "com.example.psyduck"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAH_Iid7PPuYnai_yS4WYVHlVoJ4qdTGgI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
